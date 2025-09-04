@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <title>Simon Game Webcontroller</title>
+    <script defer src="controller.js"></script>
+    <link href="controller.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+</head>
+<body>
+<h1>Webcontroller <small id="controllerId">(id)</small></h1>
+<div class="lcd-display">
+    <div class="lcd-line"></div>
+    <div class="lcd-line"></div>
+    <div class="lcd-line"></div>
+    <div class="lcd-line"></div>
+    <div class="lcd-line"></div>
+</div>
+<div class="joystick-container">
+    <button class="color-button green"   data-color="green"  data-tone="329" id="ready"></button>
+    <button class="color-button red"     data-color="red"    data-tone="261"></button>
+    <button class="color-button yellow"  data-color="yellow" data-tone="392"></button>
+    <button class="color-button blue"    data-color="blue"   data-tone="195"></button>
+    <div class="joystick-center">●</div>
+
+</div>
+</body>
+</html>
+
